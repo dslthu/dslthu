@@ -4,5 +4,5 @@ M.S. student in Computer Science at **Tsinghua University** (`'27`, advised by P
 
 - **Homepage:** [dslthu.github.io](https://dslthu.github.io)
 - **Research:** [TRACE](https://github.com/dslthu/TRACE) (*AAAI 2027 Main Technical Track, First Author*)
-- **Open Source:** [TraceLab](https://github.com/dslthu/trace-lab) · Upstream PRs: sgl-project/sglang#57553, vllm-project/vllm#73900
+- **Open Source:** [kvsim](https://github.com/dslthu/kvsim) (C++20 KV-Cache, RadixTree & EAGLE-3 Simulator) · [TraceLab v2.0](https://github.com/dslthu/trace-lab) ([Live Demo](https://dslthu.github.io/trace-lab/)) · Upstream contributor to SGLang & vLLM
 - **Contact:** [dslthu.cs@gmail.com](mailto:dslthu.cs@gmail.com) · [LinkedIn](https://www.linkedin.com/in/dslthu/) · X `@dslthu`
