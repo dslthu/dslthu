@@ -1,6 +1,6 @@
 ### Hi, I'm Songlin Du
 
-M.S. student in Computer Science at **Tsinghua University** (`'27`, advised by Prof. Haohuan Fu), working on **LLM Serving & Speculative Decoding** and **Tool-Using Code Agents & Evaluation**. Previously Software Engineer Intern at **Apple**, Research Intern at **Huawei Munich Research Center**, and DAAD exchange student at **TU Munich (TUM)**.
+M.S. student in Computer Science at **Tsinghua University** (`'27`, advised by Prof. Haohuan Fu), working on **AI Infra & ML Systems** (SGLang/vLLM, Speculative Decoding, GPU/MoE Systems) and **Tool-Using Code Agents & Evaluation**. Previously Software Engineer Intern at **Apple**, Research Intern at **Huawei Munich Research Center**, and DAAD exchange student at **TU Munich (TUM)**.
 
 - **Homepage:** [dslthu.github.io](https://dslthu.github.io)
 - **Research:** [TRACE](https://github.com/dslthu/TRACE) (*AAAI 2027 Main Technical Track, First Author*)
