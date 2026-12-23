@@ -1,4 +1,4 @@
-### Hi, I'm Songlin Du
+### Hi, I'm Songlin Du ![](https://komarev.com/ghpvc/?username=dslthu)
 
 M.S. student in Computer Science at **Tsinghua University** (`'27`, advised by Prof. Haohuan Fu), working on **AI Infra & ML Systems** (SGLang/vLLM, Speculative Decoding, GPU/MoE Systems) and **Tool-Using Code Agents & Evaluation**. Previously Software Engineer Intern at **Apple**, Research Intern at **Huawei Munich Research Center**, and DAAD exchange student at **TU Munich (TUM)**.
 
